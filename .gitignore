@@ -1,0 +1,67 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Secrets / private configs
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.token
+id_rsa
+id_rsa.pub
+config.local.*
+secrets.*
+credentials.*
+
+# Logs / temporary files
+logs/
+log/
+*.log
+tmp/
+temp/
+.cache/
+
+# Experiment outputs
+outputs/
+runs/
+wandb/
+tensorboard/
+lightning_logs/
+
+# Local datasets and generated data
+data/*
+!data/README.md
+dataset/
+datasets/
+
+# Large binary/model files
+*.pt
+*.joblib
+*.pkl
+*.ckpt
+*.pth
+
+# Do not ignore release archive
+!D2G-TO_data_v1.zip
